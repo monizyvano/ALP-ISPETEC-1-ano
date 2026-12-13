@@ -1,14 +1,15 @@
 Algoritmo "antecessor_sucessor"
 
 Var
-// Seï¿½ï¿½o de Declaraï¿½ï¿½es das variï¿½veis 
+// Seção de Declarações das variáveis 
   n:inteiro
 
 Inicio
-// Seï¿½ï¿½o de Comandos, procedimento, funï¿½ï¿½es, operadores, etc... 
+// Seção de Comandos, procedimento, funções, operadores, etc... 
     escreva("digite um numero:")
     leia(n)
-    escreval("O seu sucessor ï¿½: ",n+1)
-    escreval("O seu antecessor ï¿½: ",n-1)
+    escreval("O seu sucessor é: ",n+1)
+    escreval("O seu antecessor é: ",n-1)
     
 
+Fimalgoritmo
