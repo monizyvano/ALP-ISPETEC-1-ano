@@ -15,8 +15,13 @@ Inicio
     leia(n1)
     escreval("digite o 2º número:")
     leia(n2)
-    se(n1<>n2 E n2<n1)entao
-       escreva("numeros:",n2,n1)
+    se(n1<>n2)entao
+       se (n2>n1) entao
+          escreva("numeros:",n2,n1)
+       senao
+            escreva("numeros:",n1,n2)
+       fimse
+    
     senao
          escreval("ERRO:valores iguais/não decrescente")
     fimse

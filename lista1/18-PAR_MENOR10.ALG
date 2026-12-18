@@ -16,6 +16,8 @@ Inicio
          se (resto=0) entao
             se(numero<10)entao
                escreva("O número", numero," atende as condições")
+            senao
+                 escreva("O número", numero," não atende as condições")
             fimse
          senao
           escreva("O número", numero," não atende as condições")

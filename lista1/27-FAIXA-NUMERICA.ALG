@@ -13,7 +13,7 @@ Inicio
        escreva("digite um número:")
        leia(num)
        se(num >=20 E num<=90)entao
-          escreva("O número ",num," está na faixa 20-60.")
+          escreva("O número ",num," está na faixa 20-90.")
           senao
                escreva("O número ",num," não está na faixa 20-90.")
         fimse

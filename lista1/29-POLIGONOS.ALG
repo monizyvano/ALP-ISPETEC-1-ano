@@ -22,7 +22,7 @@ Inicio
         senao
              se (NL=4) entao
                 AQ<-ML*ML
-                escreval("TRIÂNGULO")
+                escreval("QUADRADO")
                 escreval("O valor da area é:",AQ)
              senao
                   se (NL=5) entao

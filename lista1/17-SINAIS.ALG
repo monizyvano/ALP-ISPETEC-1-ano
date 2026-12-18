@@ -1,4 +1,4 @@
-Algoritmo "par_menor10"
+Algoritmo "Sinais"
 // Disciplina   : [Linguagem e Lógica de Programação]
 // Professor   : Antonio Carlos Nicolodi
 // Descrição   : Aqui você descreve o que o programa faz! (função)
@@ -6,20 +6,22 @@ Algoritmo "par_menor10"
 // Data atual  : 22/11/2026
 Var
 // Seção de Declarações das variáveis
-    numero,resto:inteiro
+    cod:inteiro
+    resp:caracter
 
 Inicio
 // Seção de Comandos, procedimento, funções, operadores, etc...
-       escreva("digite um numero;")
-       leia(numero)
-       resto<-numero%2
-         se (resto=0) entao
-            se(numero<10)entao
-               escreva("O número", numero," atende as condições")
-            fimse
-         senao
-          escreva("O número", numero," não atende as condições")
-         fimse
+  escreva("Digite um código: 1 (Sinal vermelho), 2 (Sinal verde):")
+  leia(cod)
+  escolha cod
+          caso 1
+               resp:="sinal vermelho — aguarde"
+          caso 2:
+               resp:="sinal verde — siga"
+          outrocaso
+                   resp:="código INVALIDO"
+  fimescolha
+  escreval("Caro peão : ",resp)
 
 
 Fimalgoritmo
