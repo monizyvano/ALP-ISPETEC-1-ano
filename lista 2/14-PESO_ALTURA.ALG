@@ -12,8 +12,10 @@ Var
 Inicio
 // Seção de Comandos, procedimento, funções, operadores, etc... 
      para i<-1 ate 37 faca
-          escreva("Digite a idade da ",i,"º pessoa: ")
+          escreva("Digite o peso da ",i,"º pessoa: ")
           leia(peso)
+          escreva("Digite a idade da ",i,"º pessoa: ")
+          leia(idade)
           escreva("digite a altura da ",i,"º pessoa: ")
           leia(altura)
           
@@ -21,14 +23,14 @@ Inicio
              QPM50:=QPM50+1
           senao
                se(idade>10 e idade< 20) entao
-                           somaAlturas <- somaAlturas +alturas
+                           somaAlturas <- somaAlturas +altura
                fimse
           fimse
           se (peso<40.0) entao
              QPI40<- QPI40 +1
           fimse
      fimpara
-            MA<-somaAlturas/QP1020
+            MA<-somaAlturas/QPA1020
             percentagem<-(QPI40/37)*100
             escreval("Pessoas superiores a 50 anos: ",QPM50)
             escreval("Media de altura pessoas de 10-20 anos: ",MA)

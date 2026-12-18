@@ -16,7 +16,7 @@ Inicio
      leia(lado2)
      escreva("digite o lado 1 do triângulo:")
      leia(lado3)
-     se (lada1=lado2 E lado2=lado3 E lado1=lado3)ENTAO
+     se (lado1=lado2 E lado2=lado3 E lado1=lado3)ENTAO
         escreva("Este triângulo e equilatero")
         senao
           se (lado1<>lado2 E lado2<>lado3 E lado3<>lado1)ENTAO

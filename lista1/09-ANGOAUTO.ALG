@@ -18,8 +18,7 @@ Inicio
  leia(salarioFixo)
  escreva("quanto recebe por cada carro vendido?:")
  leia(valorPorcarrovendido)
- escreva("digite o salario fixo:")
- leia(salarioFixo)
+
 
   comissao<-carrosvendidos*valorPorcarrovendido
   taxadeVendas<-valortotalvendas*(5/100)

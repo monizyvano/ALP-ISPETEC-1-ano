@@ -28,8 +28,8 @@ Inicio
             se (media < 8) entao
                escreva("digite a nota do exame:")
                leia(notaE)
-               soma<- media+notaE
-               Nmedia<-soma/2
+               somaE<- media+notaE
+               Nmedia<-somaE/2
                se (Nmedia>=6) entao
                   escreval("O aluno foi Aprovado em exame")
                   escreval("A media é ",Nmedia)

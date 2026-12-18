@@ -14,16 +14,17 @@ Inicio
    escolha (forma)
       caso 1
          total <- preco * 0.90
+         escreval("Total a pagar: ", total)
       caso 2
          total <- preco * 0.85
+         escreval("Total a pagar: ", total)
       caso 3
          total <- preco
+         escreval("Total a pagar: ", total)
       caso 4
          total <- preco * 1.10
+         escreval("Total a pagar: ", total)
       outrocaso
          escreval("Codigo de pagamento invalido")
    fimescolha
-
-   escreval("Total a pagar: ", total)
-
 Fimalgoritmo

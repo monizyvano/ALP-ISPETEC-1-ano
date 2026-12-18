@@ -6,7 +6,7 @@ Algoritmo "NCR"
 // Data atual  : 15/12/2026
 Var
 // Seção de Declarações das variáveis 
-   i,PS,PN,MS,HN,QN:inteiro
+   i,PS,PN,MS,HN,QN,QH:inteiro
    sexo,resp:caracter
    percentagem:real
 
@@ -26,6 +26,10 @@ Inicio
               fimse
               se (resp="n" e sexo="masculino") entao
                  HN:=HN+1
+                 senao
+                      se (resp="s" e sexo="femenino")entao
+                         MS:=MS+1
+                      fimse
               fimse
               se (sexo = "masculino") entao
                  QH:=QH +1

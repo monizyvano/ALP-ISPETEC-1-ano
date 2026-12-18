@@ -19,6 +19,7 @@ Inicio
     se (idade<18) entao
        AF<-18-idade
        escreval("Faltam ",AF," anos para o alistamento.")
+    senao
        se (idade>18) entao
           AP<-idade-18
           escreva("Já se passaram ",AP," anos do alistamento.")

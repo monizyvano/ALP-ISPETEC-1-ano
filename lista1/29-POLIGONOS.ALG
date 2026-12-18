@@ -16,9 +16,9 @@ Inicio
      escreva("digite a medida do lado:")
      leia(ML)
      se (NL=3) entao
-        PT<-PT*3
+        ML<-ML*3
         escreval("TRIÂNGULO")
-        escreval("O valor do perímetro é:",PT)
+        escreval("O valor do perímetro é:",ML)
         senao
              se (NL=4) entao
                 AQ<-ML*ML

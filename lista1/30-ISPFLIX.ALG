@@ -20,7 +20,7 @@ Inicio
 
 
      se (diaSemana="segunda" OU diaSemana="terça" OU diaSemana="quinta") entao
-         desconto=PN*(40/100)
+         desconto<-PN*(40/100)
            PN<-PN-desconto
         se (tipoF = "estreia") entao
            Acrescimo<-PN*(15/100)
@@ -33,7 +33,7 @@ Inicio
        se (tipoF ="estreia") entao
           Acrescimo<-PN*(15/100)
           PF<-PN+Acrescimo
-          escreva("O preço final a pagar é de:")
+          escreva("O preço final a pagar é de: ",PF)
        senao
         escreva("Preço final a pagar é:",PN)
        fimse
